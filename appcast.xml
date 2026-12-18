@@ -4,6 +4,18 @@
     <title>OmniPeer</title>
     <language>it</language>
     <item>
+      <title>OmniPeer 1.1.0</title>
+      <pubDate>Fri, 18 Dec 2026 17:26:18 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;&lt;b&gt;🇮🇹&lt;/b&gt; Una versione dedicata all'affidabilità, con qualche comodità in più.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;I download eD2k non sovrascrivono più un file con lo stesso nome: scaricano in un file &lt;code&gt;.part&lt;/code&gt; e alla fine prendono un nome libero&lt;/li&gt;&lt;li&gt;Più link incollati o trascinati insieme vengono aggiunti tutti; i magnet v2 e ibridi sono accettati&lt;/li&gt;&lt;li&gt;I link ed2k aperti dal browser e i link a server eD2k funzionano&lt;/li&gt;&lt;li&gt;Se una porta è occupata o la cartella di download non è disponibile, il motore P2P parte lo stesso e lo segnala nelle Impostazioni&lt;/li&gt;&lt;li&gt;«Riavvia motore» funziona sempre e mostra il motivo quando il motore non parte&lt;/li&gt;&lt;li&gt;Pausa, copia del link e Mostra nel Finder valgono per tutti i trasferimenti selezionati; l'eliminazione chiede sempre conferma&lt;/li&gt;&lt;li&gt;Ricerca con il pulsante «Interrompi», avviso prima di scaricare un file a rischio e filtro anti-spam più preciso&lt;/li&gt;&lt;li&gt;Torrent in pausa davvero fermi, velocità di upload reali, chiusura che salva i progressi eD2k&lt;/li&gt;&lt;li&gt;Porte e cartella controllate nelle Impostazioni, traduzioni inglesi complete&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;🇬🇧&lt;/b&gt; A release focused on reliability, with a few conveniences.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;eD2k downloads no longer overwrite a file with the same name: they download into a &lt;code&gt;.part&lt;/code&gt; file and take a free name when done&lt;/li&gt;&lt;li&gt;Several links pasted or dropped at once are all added; v2 and hybrid magnets are accepted&lt;/li&gt;&lt;li&gt;ed2k links opened from the browser and eD2k server links work&lt;/li&gt;&lt;li&gt;If a port is busy or the download folder is unavailable, the P2P engine still starts and says so in Settings&lt;/li&gt;&lt;li&gt;“Restart Engine” always works and shows why the engine doesn't start&lt;/li&gt;&lt;li&gt;Pause, Copy P2P Link and Show in Finder apply to every selected transfer; deleting always asks for confirmation&lt;/li&gt;&lt;li&gt;Search gets a Stop button, a warning before downloading a risky file and a more accurate spam filter&lt;/li&gt;&lt;li&gt;Paused torrents really stop, upload speeds are real, quitting saves eD2k progress&lt;/li&gt;&lt;li&gt;Ports and folder are checked in Settings, English translation complete&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/dimpemekug/OmniPeer-releases/releases/download/v1.1.0/OmniPeer-1.1.0.dmg" length="24081793" type="application/octet-stream" sparkle:edSignature="j0AxIaK+jrKhMPK7wzJ+D1+5EN4ssxvXWeFGF1Frzu4vL7HQl9sYqGBpwhBE5VILGfFNcBqLMip+DBe/Rgm1Ag==" />
+    </item>
+    <item>
       <title>OmniPeer 1.0.1</title>
       <pubDate>Wed, 11 Nov 2026 13:38:05 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
